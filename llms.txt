@@ -9,6 +9,7 @@ Soroush Taheri builds and ships production machine learning systems: LSTM-based 
 - Experience: 8+ years across academia and industry
 - Education: M.S. Computer Science (Software Engineering), Shahid Beheshti University (GPA 3.9)
 - Publications: 4, including in Scientometrics and IEEE conference proceedings
+- Peer review: reviewer for Scientometrics (Springer Nature), 2023 and 2024
 - Focus areas: Deep Learning, Computer Vision, NLP, forecasting/time-series (LSTM), applied ML for business analytics
 - Contact: soroush.thr@gmail.com
 - GitHub: https://github.com/soroush-thr

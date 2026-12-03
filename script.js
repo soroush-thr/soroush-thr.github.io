@@ -110,7 +110,8 @@ function initScrollAnimations() {
 // Publication filter functionality
 function initPublicationFilter() {
     const filterButtons = document.querySelectorAll('.filter-btn');
-    const publicationItems = document.querySelectorAll('.publication-item');
+    // Only filter categorized publications (leaves the Peer Review card alone)
+    const publicationItems = document.querySelectorAll('.publication-item[data-category]');
 
     filterButtons.forEach(button => {
         button.addEventListener('click', () => {

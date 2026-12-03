@@ -113,11 +113,14 @@
                             <span>Click to view details</span>
                         </div>
                         <ul class="experience-achievements">
-                            <li><strong>Backtesting Engine:</strong> Designed and implemented the backtesting engine used to test trading strategies end-to-end, covering signal construction, position sizing, execution assumptions, and performance attribution.</li>
-                            <li><strong>Research Automation:</strong> Turned manual, ad-hoc analyses into reproducible pipelines that run parameter sweeps across large hypothesis spaces and rank results automatically.</li>
-                            <li><strong>Statistical Validation:</strong> Built the statistical validation layer separating real edge from noise, including walk-forward and out-of-sample testing, look-ahead and data-leakage checks, multiple-testing correction, and significance testing on backtested returns.</li>
-                            <li><strong>Data Foundation:</strong> Owned ingestion pipelines for multi-source market and alternative datasets, cleaning and alignment of irregular time series, and a reproducible feature engineering layer.</li>
-                            <li><strong>Machine Learning Forecasting:</strong> Applied gradient boosting, stacked ensembles, and sequential models (LSTM/GRU) for time-series forecasting, benchmarked against quantitative baselines.</li>
+                            <li><strong>Overview:</strong> Building the research, data, and LLM infrastructure behind a systematic research platform for gold and FX markets.</li>
+                            <li><strong>Regime &amp; Event Research:</strong> Run event-study and regime research on intraday gold: session-to-session regime persistence, three-state regime classification, high/low containment, and batch parameter sweeps, scored by a typed metrics engine with CAR/CAAR event charts.</li>
+                            <li><strong>Statistical Validation:</strong> Built the validation layer that separates real edge from noise: pre-registered hypotheses frozen before scoring, untouched holdout sets, bootstrap inference, Romano-Wolf multiple-testing correction (rewritten to O(m)), confound controls, and power analysis.</li>
+                            <li><strong>Macro Layer:</strong> Built a DXY/broad-USD pipeline, gold-dollar cointegration work, a cross-asset factor panel with joint macro regimes, and an economic-release calendar with consensus forecasts backfilled from ALFRED vintage data so nothing looks ahead.</li>
+                            <li><strong>Anomaly Detection:</strong> Built a price anomaly detection pipeline (causal rolling-MAD, severity ranking, &plusmn;24h lift profiles) and a Streamlit explorer for researchers.</li>
+                            <li><strong>Data Foundation:</strong> Own MT5, FRED/ALFRED, and LBMA ingestion into Parquet/DuckDB, a scheduled fetch workflow with audits, and a custom git merge driver for timestamp-keyed Parquet files.</li>
+                            <li><strong>LLM Pipelines:</strong> Built Persian-language generation pipelines on Gemini: a 1,750-item structured knowledge base from source texts (JSON-Schema output, model review, human override), versioned prompts, automated quality checks, a memory layer that cut repeated content ~80%, and per-call cost/latency tracing.</li>
+                            <li><strong>Stakeholder Reporting:</strong> Ship results as bilingual (English/Persian, RTL) reports and a mobile-ready dashboard for non-technical stakeholders.</li>
                         </ul>
                     </div>
                 </div>
