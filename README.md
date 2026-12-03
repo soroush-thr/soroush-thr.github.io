@@ -246,7 +246,7 @@ The code in this repository (HTML/CSS/JS) is available under the [MIT License](L
 - **LinkedIn**: [linkedin.com/in/soroush-thr](https://www.linkedin.com/in/soroush-thr)
 - **GitHub**: [github.com/soroush-thr](https://github.com/soroush-thr)
 - **Google Scholar**: [View Profile](https://scholar.google.com/citations?hl=en&user=hhoL598AAAAJ)
-- **ORCID**: [0000-0002-5885-3036](https://orcid.org/my-orcid?orcid=0000-0002-5885-3036)
+- **ORCID**: [0000-0002-5885-3036](https://orcid.org/0000-0002-5885-3036)
 - **ResearchGate**: [Profile](https://www.researchgate.net/profile/Soroush_Taheri)
 
 ## 🙏 Acknowledgments
